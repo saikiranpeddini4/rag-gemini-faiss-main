@@ -1,0 +1,6 @@
+﻿strategy,chunks,avg_chunk_chars,min_chunk_chars,max_chunk_chars,ingestion_seconds,avg_retrieval_ms,keyword_hits,questions,keyword_hit_at_5_percent,avg_precision_at_5,avg_recall_at_5,avg_mrr_at_5
+fixed,5,476.6,384,500,1.01,1125.36,10,10,100.0,0.34,1.0,0.95
+recursive,6,406.33,308,476,1.392,1110.21,10,10,100.0,0.32,1.0,1.0
+token,2,1192.0,384,2000,1.314,1128.54,10,10,100.0,0.22,1.0,0.9
+markdown,6,401.67,256,493,1.344,1159.22,10,10,100.0,0.42,1.0,1.0
+semantic,2,1073.5,451,1696,3.573,1216.2,10,10,100.0,0.2,1.0,1.0

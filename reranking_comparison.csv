@@ -1,0 +1,6 @@
+strategy,precision_before,precision_after,precision_change,recall_before,recall_after,recall_change,mrr_before,mrr_after,mrr_change,avg_latency_before_ms,avg_latency_after_ms,median_latency_before_ms,median_latency_after_ms,rankings_changed,questions_compared
+fixed,0.34,0.34,0.0,1.0,1.0,0.0,0.95,1.0,0.050000000000000044,1125.357,2120.66,1125.065,1247.78,7,10
+markdown,0.42,0.42,0.0,1.0,1.0,0.0,1.0,1.0,0.0,1159.216,1169.981,1138.46,1149.915,10,10
+recursive,0.32,0.32,0.0,1.0,1.0,0.0,1.0,1.0,0.0,1110.214,1317.435,1108.12,1294.005,10,10
+semantic,0.2,0.2,0.0,1.0,1.0,0.0,1.0,0.95,-0.050000000000000044,1216.205,1193.232,1142.73,1203.315,1,10
+token,0.22,0.22,0.0,1.0,1.0,0.0,0.9,0.95,0.04999999999999993,1128.545,1264.45,1124.69,1244.745,1,10

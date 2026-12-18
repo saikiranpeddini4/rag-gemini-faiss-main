@@ -1,0 +1,34 @@
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache and test artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local RAG data and indexes
+data/index/
+data/uploads/
+*.db
+*.sqlite
+*.sqlite3
+faiss.index
+
+# Temporary debugging scripts
+debug_merge.py
+inspect_semantic.py
+inspect_semantic_stages.py
+
+# Older benchmark output versions
+benchmark_results_v1.csv
+benchmark_details_v1.csv

@@ -1,0 +1,53 @@
+
+[
+  {
+    "question": "What is Retrieval-Augmented Generation?",
+    "expected_terms": ["language model", "external knowledge"],
+    "relevant_sections": ["introduction"]
+  },
+  {
+    "question": "How does RAG reduce hallucinations?",
+    "expected_terms": ["relevant passages", "answer"],
+    "relevant_sections": ["introduction"]
+  },
+  {
+    "question": "What is fixed-size chunking?",
+    "expected_terms": ["characters", "meaning"],
+    "relevant_sections": ["chunking"]
+  },
+  {
+    "question": "How does semantic chunking identify topic changes?",
+    "expected_terms": ["sentence", "similarity", "topic"],
+    "relevant_sections": ["chunking"]
+  },
+  {
+    "question": "What is FAISS used for?",
+    "expected_terms": ["similarity search", "dense vectors"],
+    "relevant_sections": ["faiss"]
+  },
+  {
+    "question": "What is the difference between flat and approximate FAISS indexes?",
+    "expected_terms": ["exact search", "accuracy"],
+    "relevant_sections": ["faiss"]
+  },
+  {
+    "question": "What is BM25 good at?",
+    "expected_terms": ["keyword", "error codes"],
+    "relevant_sections": ["hybrid"]
+  },
+  {
+    "question": "What is hybrid retrieval?",
+    "expected_terms": ["dense embeddings", "BM25", "rankings"],
+    "relevant_sections": ["hybrid"]
+  },
+  {
+    "question": "How does Reciprocal Rank Fusion work?",
+    "expected_terms": ["ranks", "scores"],
+    "relevant_sections": ["hybrid"]
+  },
+  {
+    "question": "Which metrics evaluate retrieval quality?",
+    "expected_terms": ["recall", "mean reciprocal rank"],
+    "relevant_sections": ["evaluation"]
+  }
+]

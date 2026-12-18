@@ -1,0 +1,51 @@
+﻿strategy,question,expected_terms,relevant_sections,keyword_hit,precision_at_5,recall_at_5,mrr_at_5,relevant_sections_retrieved,retrieval_ms,retrieved_chunk_ids
+fixed,What is Retrieval-Augmented Generation?,language model; external knowledge,introduction,1,0.2,1.0,1.0,introduction,1111.88,0; 4; 2; 3; 1
+fixed,How does RAG reduce hallucinations?,relevant passages; answer,introduction,1,0.2,1.0,1.0,introduction,1104.6,0; 4; 1; 2; 3
+fixed,What is fixed-size chunking?,characters; meaning,chunking,1,0.4,1.0,1.0,chunking,1130.37,1; 0; 2; 3; 4
+fixed,How does semantic chunking identify topic changes?,sentence; similarity; topic,chunking,1,0.4,1.0,1.0,chunking,1119.76,1; 0; 3; 2; 4
+fixed,What is FAISS used for?,similarity search; dense vectors,faiss,1,0.4,1.0,1.0,faiss,1147.04,2; 1; 3; 0; 4
+fixed,What is the difference between flat and approximate FAISS indexes?,exact search; accuracy,faiss,1,0.4,1.0,1.0,faiss,1151.69,2; 1; 3; 4; 0
+fixed,What is BM25 good at?,keyword; error codes,hybrid,1,0.4,1.0,0.5,hybrid,1104.09,4; 3; 2; 1; 0
+fixed,What is hybrid retrieval?,dense embeddings; BM25; rankings,hybrid,1,0.4,1.0,1.0,hybrid,1150.27,3; 2; 0; 4; 1
+fixed,How does Reciprocal Rank Fusion work?,ranks; scores,hybrid,1,0.4,1.0,1.0,hybrid,1096.81,3; 4; 0; 2; 1
+fixed,Which metrics evaluate retrieval quality?,recall; mean reciprocal rank,evaluation,1,0.2,1.0,1.0,evaluation,1137.06,4; 0; 3; 2; 1
+recursive,What is Retrieval-Augmented Generation?,language model; external knowledge,introduction,1,0.2,1.0,1.0,introduction,1086.89,0; 5; 3; 2; 4
+recursive,How does RAG reduce hallucinations?,relevant passages; answer,introduction,1,0.2,1.0,1.0,introduction,1099.57,0; 5; 2; 1; 3
+recursive,What is fixed-size chunking?,characters; meaning,chunking,1,0.4,1.0,1.0,chunking,1111.08,1; 0; 2; 3; 4
+recursive,How does semantic chunking identify topic changes?,sentence; similarity; topic,chunking,1,0.4,1.0,1.0,chunking,1096.45,1; 2; 0; 4; 3
+recursive,What is FAISS used for?,similarity search; dense vectors,faiss,1,0.2,1.0,1.0,faiss,1105.16,2; 3; 4; 5; 0
+recursive,What is the difference between flat and approximate FAISS indexes?,exact search; accuracy,faiss,1,0.2,1.0,1.0,faiss,1103.11,2; 3; 4; 5; 1
+recursive,What is BM25 good at?,keyword; error codes,hybrid,1,0.4,1.0,1.0,hybrid,1119.91,4; 5; 3; 2; 1
+recursive,What is hybrid retrieval?,dense embeddings; BM25; rankings,hybrid,1,0.4,1.0,1.0,hybrid,1121.62,3; 4; 0; 5; 2
+recursive,How does Reciprocal Rank Fusion work?,ranks; scores,hybrid,1,0.4,1.0,1.0,hybrid,1127.06,4; 5; 0; 2; 3
+recursive,Which metrics evaluate retrieval quality?,recall; mean reciprocal rank,evaluation,1,0.4,1.0,1.0,evaluation,1131.29,5; 4; 3; 0; 2
+token,What is Retrieval-Augmented Generation?,language model; external knowledge,introduction,1,0.2,1.0,1.0,introduction,1115.69,0; 1
+token,How does RAG reduce hallucinations?,relevant passages; answer,introduction,1,0.2,1.0,1.0,introduction,1146.51,0; 1
+token,What is fixed-size chunking?,characters; meaning,chunking,1,0.2,1.0,1.0,chunking,1120.73,0; 1
+token,How does semantic chunking identify topic changes?,sentence; similarity; topic,chunking,1,0.2,1.0,1.0,chunking,1118.79,0; 1
+token,What is FAISS used for?,similarity search; dense vectors,faiss,1,0.2,1.0,1.0,faiss,1124.93,0; 1
+token,What is the difference between flat and approximate FAISS indexes?,exact search; accuracy,faiss,1,0.2,1.0,1.0,faiss,1124.45,0; 1
+token,What is BM25 good at?,keyword; error codes,hybrid,1,0.2,1.0,0.5,hybrid,1151.1,1; 0
+token,What is hybrid retrieval?,dense embeddings; BM25; rankings,hybrid,1,0.2,1.0,1.0,hybrid,1104.54,0; 1
+token,How does Reciprocal Rank Fusion work?,ranks; scores,hybrid,1,0.2,1.0,0.5,hybrid,1138.21,1; 0
+token,Which metrics evaluate retrieval quality?,recall; mean reciprocal rank,evaluation,1,0.4,1.0,1.0,evaluation,1140.5,1; 0
+markdown,What is Retrieval-Augmented Generation?,language model; external knowledge,introduction,1,1.0,1.0,1.0,introduction,1397.66,0; 5; 3; 4; 1
+markdown,How does RAG reduce hallucinations?,relevant passages; answer,introduction,1,1.0,1.0,1.0,introduction,1152.71,0; 5; 1; 3; 4
+markdown,What is fixed-size chunking?,characters; meaning,chunking,1,0.2,1.0,1.0,chunking,1147.1,1; 2; 4; 0; 3
+markdown,How does semantic chunking identify topic changes?,sentence; similarity; topic,chunking,1,0.2,1.0,1.0,chunking,1116.53,1; 4; 3; 0; 2
+markdown,What is FAISS used for?,similarity search; dense vectors,faiss,1,0.2,1.0,1.0,faiss,1139.6,2; 4; 3; 0; 1
+markdown,What is the difference between flat and approximate FAISS indexes?,exact search; accuracy,faiss,1,0.2,1.0,1.0,faiss,1110.27,2; 3; 4; 1; 0
+markdown,What is BM25 good at?,keyword; error codes,hybrid,1,0.4,1.0,1.0,hybrid,1122.56,4; 3; 5; 2; 1
+markdown,What is hybrid retrieval?,dense embeddings; BM25; rankings,hybrid,1,0.4,1.0,1.0,hybrid,1115.64,3; 4; 0; 5; 1
+markdown,How does Reciprocal Rank Fusion work?,ranks; scores,hybrid,1,0.4,1.0,1.0,hybrid,1137.32,3; 5; 4; 0; 2
+markdown,Which metrics evaluate retrieval quality?,recall; mean reciprocal rank,evaluation,1,0.2,1.0,1.0,evaluation,1152.77,5; 3; 4; 0; 2
+semantic,What is Retrieval-Augmented Generation?,language model; external knowledge,introduction,1,0.2,1.0,1.0,introduction,1086.51,0; 1
+semantic,How does RAG reduce hallucinations?,relevant passages; answer,introduction,1,0.2,1.0,1.0,introduction,1116.62,0; 1
+semantic,What is fixed-size chunking?,characters; meaning,chunking,1,0.2,1.0,1.0,chunking,1081.62,1; 0
+semantic,How does semantic chunking identify topic changes?,sentence; similarity; topic,chunking,1,0.2,1.0,1.0,chunking,1204.29,1; 0
+semantic,What is FAISS used for?,similarity search; dense vectors,faiss,1,0.2,1.0,1.0,faiss,1261.09,1; 0
+semantic,What is the difference between flat and approximate FAISS indexes?,exact search; accuracy,faiss,1,0.2,1.0,1.0,faiss,1162.55,1; 0
+semantic,What is BM25 good at?,keyword; error codes,hybrid,1,0.2,1.0,1.0,hybrid,1122.91,1; 0
+semantic,What is hybrid retrieval?,dense embeddings; BM25; rankings,hybrid,1,0.2,1.0,1.0,hybrid,1470.7,1; 0
+semantic,How does Reciprocal Rank Fusion work?,ranks; scores,hybrid,1,0.2,1.0,1.0,hybrid,1601.48,1; 0
+semantic,Which metrics evaluate retrieval quality?,recall; mean reciprocal rank,evaluation,1,0.2,1.0,1.0,evaluation,1054.28,1; 0
